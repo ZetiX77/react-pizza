@@ -1,0 +1,21 @@
+.pizza-container {
+  display: flex;
+  flex-direction: column;
+  gap: 35px;
+  padding: 20px 40px;
+}
+
+.pizza-title {
+  font-family: sans-serif;
+  font-weight: 700;
+  font-size: 32px;
+  color: #000000;
+}
+
+.pizza-menu{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  padding: 0 20px;
+  align-items: center;
+}
